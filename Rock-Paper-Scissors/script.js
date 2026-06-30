@@ -18,7 +18,7 @@ function getHumanChoice(){
 }
 
 
-function playround(computerChoice, humanChoice){
+function playround(){
     let humanScore = 0;
     let computerScore = 0;
 

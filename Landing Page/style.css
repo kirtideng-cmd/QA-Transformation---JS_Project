@@ -73,6 +73,9 @@ button{
     display:flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden; 
+    border-radius: 7px;
+    border: 5px solid white
 }
 .hero-left {
     max-width: 450px;
@@ -107,6 +110,7 @@ button{
 
     border:4px solid #3882F6;
     border-radius:10px;
+    overflow: hidden; 
 }
 
 .card p{
@@ -184,4 +188,17 @@ footer{
     text-align:center;
 
     padding:40px;
+}
+
+.class-right img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+
+.box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+<script defer src="main.js"></script></head>
+<body>
+  <div class="container">
+
+    <h1>Weather App</h1>
+
+    <form id="weather-form">
+      <input 
+        type="text" 
+        id="location-input" 
+        placeholder="Enter city name"
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <button id="toggle-unit">Switch °C / °F</button>
+
+    <div id="loading" class="hidden">
+      Loading...
+    </div>
+
+    <div id="weather-card">
+      <!-- Weather data will come here -->
+    </div>
+
+  </div>
+</body>
+</html>
