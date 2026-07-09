@@ -30,15 +30,24 @@ function updateBackground(condition){
     const weatherCondition = condition.toLowerCase();
 
      if (weatherCondition.includes("rain")) {
-        body.style.backgroundColor = "#87CEEB";
-    } else if (weatherCondition.includes("cloud")) {
-        body.style.backgroundColor = "#B0BEC5";
-    } else if (weatherCondition.includes("clear")) {
-        body.style.backgroundColor = "#FFD54F";
-    } else if (weatherCondition.includes("snow")) {
-        body.style.backgroundColor = "#E1F5FE";
-    } else {
-        body.style.backgroundColor = "#F5F5F5";
-    }
+    body.style.background =
+        "linear-gradient(135deg, #3A6073, #16222A)";
+}
+else if (weatherCondition.includes("cloud")) {
+    body.style.background =
+        "linear-gradient(135deg, #757F9A, #D7DDE8)";
+}
+else if (weatherCondition.includes("clear")) {
+    body.style.background =
+        "linear-gradient(135deg, #56CCF2, #F2C94C)";
+}
+else if (weatherCondition.includes("snow")) {
+    body.style.background =
+        "linear-gradient(135deg, #E6DADA, #274046)";
+}
+else {
+    body.style.background =
+        "linear-gradient(135deg, #2C3E50, #BDC3C7)";
+}
 }
 export default displayWeather;
